@@ -1,4 +1,3 @@
-# Settings
 ### Load conversations on startup
 __Default__: _false_
 
