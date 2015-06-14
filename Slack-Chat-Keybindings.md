@@ -1,21 +1,32 @@
 # Default Keybindings
-The default Slack Chat Keybindings work by entering a slack-chat mode. Press `ctrl-s` to toggle the slack chat mode. While in the slack-chat mode, you can press `j` and `k` to move the conversation selection up or down, as well as `l` and `h` to open and close the selected conversation.
+Slack Chat does not implement any default keybindings. It is up to you to decide which keys make sense to bind to each command.
 
-```cson
-'atom-workspace':
-  'cmd-m': 'slack-chat:toggle'
-  'ctrl-j': 'slack-chat:move-down'
-  'ctrl-k': 'slack-chat:move-up'
-  'ctrl-l': 'slack-chat:open-conversation'
-  'ctrl-o': 'slack-chat:close-conversation'
-```
+# Commands
+
+Toggle the visibility of the Slack Chat panel.<br>
+`slack-chat:toggle` 
+
+Move the selection of channels/ims up or down.<br>
+`slack-chat:move-down` <br>
+`slack-chat:move-up`
+
+Toggle the display of a channel/im.<br>
+`slack-chat:open-conversation`<br>
+`slack-chat:close-conversation`
+
 
 # Customization
 
-You can rebind the up/down/open/close commands to new keybindings.
+You can bind a key to any of Slack Chat's commands in the following manner:
 ```cson
-'atom-workspace':
-  'j': null
-  '{new key}': 'slack-chat:move-down'
-  ...
+# ~/.atom/keymap.cson
+'.css-selector':
+  'key-binding': 'slack-chat:command'
+```
+
+For example:
+```cson
+# ~/.atom/keymap.cson
+'body':
+  'ctrl-m': 'slack-chat:toggle'
 ```
