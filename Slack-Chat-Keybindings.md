@@ -30,3 +30,5 @@ For example:
 'body':
   'ctrl-m': 'slack-chat:toggle'
 ```
+
+You can find examples and information about keymaps in atom's [default `keymap.cson`](https://github.com/atom/atom/blob/master/dot-atom/keymap.cson)
