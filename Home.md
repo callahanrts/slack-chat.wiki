@@ -1,4 +1,3 @@
-Welcome to the slack-chat wiki!
+# Table of Contents
 
-
-[Keybindings](https://github.com/callahanrts/slack-chat/wiki/Slack-Chat-Keybindings)
+1. [Keybindings](https://github.com/callahanrts/slack-chat/wiki/Slack-Chat-Keybindings)
