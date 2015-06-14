@@ -1,7 +1,7 @@
-# Default Keybindings
+### Default Keybindings
 Slack Chat does not implement any default keybindings. It is up to you to decide which keys make sense to bind to each command.
 
-# Commands
+### Commands
 
 Toggle the visibility of the Slack Chat panel.<br>
 `slack-chat:toggle` 
@@ -15,7 +15,7 @@ Toggle the display of a channel/im.<br>
 `slack-chat:close-conversation`
 
 
-# Customization
+### Customization
 
 You can bind a key to any of Slack Chat's commands in the following manner:
 ```cson
