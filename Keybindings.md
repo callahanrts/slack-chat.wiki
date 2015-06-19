@@ -14,6 +14,9 @@ Toggle the display of a channel/im.<br>
 `slack-chat:open-conversation`<br>
 `slack-chat:close-conversation`
 
+Upload a selection of text to slack
+`slack-chat:upload-selection`
+
 
 ### Customization
 
